@@ -9,7 +9,7 @@
       "01021"
     ],
     "capoluogo": false,
-    "popolazione": 5222,
+    "popolazione": 5191,
     "superficie": 130.8617,
     "coordinate": {
       "lat": 42.7439645,
@@ -40,7 +40,7 @@
       "01010"
     ],
     "capoluogo": false,
-    "popolazione": 791,
+    "popolazione": 790,
     "superficie": 22.0529,
     "coordinate": {
       "lat": 42.4629823,
@@ -71,7 +71,7 @@
       "01022"
     ],
     "capoluogo": false,
-    "popolazione": 3258,
+    "popolazione": 3251,
     "superficie": 73.0103,
     "coordinate": {
       "lat": 42.6258333,
@@ -102,7 +102,7 @@
       "01010"
     ],
     "capoluogo": false,
-    "popolazione": 980,
+    "popolazione": 984,
     "superficie": 37.6078,
     "coordinate": {
       "lat": 42.252165,
@@ -133,7 +133,7 @@
       "01030"
     ],
     "capoluogo": false,
-    "popolazione": 4680,
+    "popolazione": 4665,
     "superficie": 37.4293,
     "coordinate": {
       "lat": 42.2181657,
@@ -164,7 +164,7 @@
       "01030"
     ],
     "capoluogo": false,
-    "popolazione": 1272,
+    "popolazione": 1276,
     "superficie": 12.4415,
     "coordinate": {
       "lat": 42.4631159,
@@ -195,7 +195,7 @@
       "01010"
     ],
     "capoluogo": false,
-    "popolazione": 2895,
+    "popolazione": 2885,
     "superficie": 92.5448,
     "coordinate": {
       "lat": 42.2751414,
@@ -226,7 +226,7 @@
       "01023"
     ],
     "capoluogo": false,
-    "popolazione": 3649,
+    "popolazione": 3645,
     "superficie": 63.4369,
     "coordinate": {
       "lat": 42.644077,
@@ -257,7 +257,7 @@
       "01020"
     ],
     "capoluogo": false,
-    "popolazione": 1695,
+    "popolazione": 1696,
     "superficie": 39.4302,
     "coordinate": {
       "lat": 42.4911337,
@@ -288,7 +288,7 @@
       "01030"
     ],
     "capoluogo": false,
-    "popolazione": 905,
+    "popolazione": 906,
     "superficie": 7.6681,
     "coordinate": {
       "lat": 42.2199891,
@@ -350,7 +350,7 @@
       "01011"
     ],
     "capoluogo": false,
-    "popolazione": 5029,
+    "popolazione": 5032,
     "superficie": 123.7302,
     "coordinate": {
       "lat": 42.4642903,
@@ -381,7 +381,7 @@
       "01010"
     ],
     "capoluogo": false,
-    "popolazione": 1647,
+    "popolazione": 1637,
     "superficie": 61.377,
     "coordinate": {
       "lat": 42.5516986,
@@ -412,7 +412,7 @@
       "01012"
     ],
     "capoluogo": false,
-    "popolazione": 6351,
+    "popolazione": 6359,
     "superficie": 41.2491,
     "coordinate": {
       "lat": 42.256475,
@@ -443,7 +443,7 @@
       "01032"
     ],
     "capoluogo": false,
-    "popolazione": 5160,
+    "popolazione": 5173,
     "superficie": 57.7922,
     "coordinate": {
       "lat": 42.3276502,
@@ -505,7 +505,7 @@
       "01030"
     ],
     "capoluogo": false,
-    "popolazione": 2411,
+    "popolazione": 2413,
     "superficie": 24.239,
     "coordinate": {
       "lat": 42.2495723,
@@ -536,7 +536,7 @@
       "01024"
     ],
     "capoluogo": false,
-    "popolazione": 2289,
+    "popolazione": 2285,
     "superficie": 20.5067,
     "coordinate": {
       "lat": 42.6446814,
@@ -567,7 +567,7 @@
       "01020"
     ],
     "capoluogo": false,
-    "popolazione": 1315,
+    "popolazione": 1314,
     "superficie": 23.9428,
     "coordinate": {
       "lat": 42.5599399,
@@ -598,7 +598,7 @@
       "01010"
     ],
     "capoluogo": false,
-    "popolazione": 1087,
+    "popolazione": 1086,
     "superficie": 37.399,
     "coordinate": {
       "lat": 42.5080763,
@@ -629,7 +629,7 @@
       "01033"
     ],
     "capoluogo": false,
-    "popolazione": 15011,
+    "popolazione": 15041,
     "superficie": 84.0444,
     "coordinate": {
       "lat": 42.2888265,
@@ -660,7 +660,7 @@
       "01020"
     ],
     "capoluogo": false,
-    "popolazione": 1444,
+    "popolazione": 1433,
     "superficie": 32.6462,
     "coordinate": {
       "lat": 42.6060981,
@@ -722,7 +722,7 @@
       "01034"
     ],
     "capoluogo": false,
-    "popolazione": 8167,
+    "popolazione": 8164,
     "superficie": 34.6431,
     "coordinate": {
       "lat": 42.3344906,
@@ -753,7 +753,7 @@
       "01030"
     ],
     "capoluogo": false,
-    "popolazione": 2024,
+    "popolazione": 2027,
     "superficie": 25.8682,
     "coordinate": {
       "lat": 42.2262678,
@@ -784,7 +784,7 @@
       "01010"
     ],
     "capoluogo": false,
-    "popolazione": 1337,
+    "popolazione": 1343,
     "superficie": 52.5228,
     "coordinate": {
       "lat": 42.5499431,
@@ -815,7 +815,7 @@
       "01035"
     ],
     "capoluogo": false,
-    "popolazione": 2551,
+    "popolazione": 2550,
     "superficie": 36.6056,
     "coordinate": {
       "lat": 42.373176,
@@ -846,7 +846,7 @@
       "01010"
     ],
     "capoluogo": false,
-    "popolazione": 1220,
+    "popolazione": 1219,
     "superficie": 44.0649,
     "coordinate": {
       "lat": 42.6440945,
@@ -877,7 +877,7 @@
       "01020"
     ],
     "capoluogo": false,
-    "popolazione": 2058,
+    "popolazione": 2056,
     "superficie": 29.2063,
     "coordinate": {
       "lat": 42.573012,
@@ -908,7 +908,7 @@
       "01025"
     ],
     "capoluogo": false,
-    "popolazione": 2374,
+    "popolazione": 2349,
     "superficie": 33.2086,
     "coordinate": {
       "lat": 42.6739173,
@@ -939,7 +939,7 @@
       "01010"
     ],
     "capoluogo": false,
-    "popolazione": 2107,
+    "popolazione": 2102,
     "superficie": 104.8317,
     "coordinate": {
       "lat": 42.5440771,
@@ -970,7 +970,7 @@
       "01010"
     ],
     "capoluogo": false,
-    "popolazione": 772,
+    "popolazione": 767,
     "superficie": 22.4258,
     "coordinate": {
       "lat": 42.626216,
@@ -1001,7 +1001,7 @@
       "01020"
     ],
     "capoluogo": false,
-    "popolazione": 841,
+    "popolazione": 843,
     "superficie": 16.4842,
     "coordinate": {
       "lat": 42.6352636,
@@ -1063,7 +1063,7 @@
       "01014"
     ],
     "capoluogo": false,
-    "popolazione": 8679,
+    "popolazione": 8642,
     "superficie": 190.3416,
     "coordinate": {
       "lat": 42.353401,
@@ -1094,7 +1094,7 @@
       "01027"
     ],
     "capoluogo": false,
-    "popolazione": 12979,
+    "popolazione": 12952,
     "superficie": 104.6714,
     "coordinate": {
       "lat": 42.5379013,
@@ -1125,7 +1125,7 @@
       "01010"
     ],
     "capoluogo": false,
-    "popolazione": 1847,
+    "popolazione": 1836,
     "superficie": 86.811,
     "coordinate": {
       "lat": 42.2677047,
@@ -1156,7 +1156,7 @@
       "01030"
     ],
     "capoluogo": false,
-    "popolazione": 4789,
+    "popolazione": 4782,
     "superficie": 10.8677,
     "coordinate": {
       "lat": 42.1967045,
@@ -1187,7 +1187,7 @@
       "01036"
     ],
     "capoluogo": false,
-    "popolazione": 9550,
+    "popolazione": 9549,
     "superficie": 83.0771,
     "coordinate": {
       "lat": 42.2424861,
@@ -1218,7 +1218,7 @@
       "01010"
     ],
     "capoluogo": false,
-    "popolazione": 865,
+    "popolazione": 861,
     "superficie": 24.2052,
     "coordinate": {
       "lat": 42.6919545,
@@ -1249,7 +1249,7 @@
       "01010"
     ],
     "capoluogo": false,
-    "popolazione": 3673,
+    "popolazione": 3667,
     "superficie": 19.3867,
     "coordinate": {
       "lat": 42.1589286,
@@ -1280,7 +1280,7 @@
       "01028"
     ],
     "capoluogo": false,
-    "popolazione": 9243,
+    "popolazione": 9183,
     "superficie": 69.4845,
     "coordinate": {
       "lat": 42.4603917,
@@ -1311,7 +1311,7 @@
       "01010"
     ],
     "capoluogo": false,
-    "popolazione": 2039,
+    "popolazione": 2042,
     "superficie": 26.7072,
     "coordinate": {
       "lat": 42.5175751,
@@ -1342,7 +1342,7 @@
       "01020"
     ],
     "capoluogo": false,
-    "popolazione": 521,
+    "popolazione": 516,
     "superficie": 42.2673,
     "coordinate": {
       "lat": 42.7570051,
@@ -1373,7 +1373,7 @@
       "01037"
     ],
     "capoluogo": false,
-    "popolazione": 8439,
+    "popolazione": 8422,
     "superficie": 52.4879,
     "coordinate": {
       "lat": 42.2914614,
@@ -1404,7 +1404,7 @@
       "01010"
     ],
     "capoluogo": false,
-    "popolazione": 1212,
+    "popolazione": 1207,
     "superficie": 5.3397,
     "coordinate": {
       "lat": 42.2834496,
@@ -1435,7 +1435,7 @@
       "01020"
     ],
     "capoluogo": false,
-    "popolazione": 2029,
+    "popolazione": 2024,
     "superficie": 26.9895,
     "coordinate": {
       "lat": 42.6857394,
@@ -1466,7 +1466,7 @@
       "01038"
     ],
     "capoluogo": false,
-    "popolazione": 7888,
+    "popolazione": 7881,
     "superficie": 78.6117,
     "coordinate": {
       "lat": 42.4184989,
@@ -1497,7 +1497,7 @@
       "01015"
     ],
     "capoluogo": false,
-    "popolazione": 6764,
+    "popolazione": 6769,
     "superficie": 60.9981,
     "coordinate": {
       "lat": 42.2417161,
@@ -1528,7 +1528,7 @@
       "01016"
     ],
     "capoluogo": false,
-    "popolazione": 15862,
+    "popolazione": 15921,
     "superficie": 278.9929,
     "coordinate": {
       "lat": 42.2545274,
@@ -1590,7 +1590,7 @@
       "01017"
     ],
     "capoluogo": false,
-    "popolazione": 8088,
+    "popolazione": 8025,
     "superficie": 208.5351,
     "coordinate": {
       "lat": 42.4167042,
@@ -1621,7 +1621,7 @@
       "01018"
     ],
     "capoluogo": false,
-    "popolazione": 2854,
+    "popolazione": 2840,
     "superficie": 43.1416,
     "coordinate": {
       "lat": 42.5691935,
@@ -1652,7 +1652,7 @@
       "01030"
     ],
     "capoluogo": false,
-    "popolazione": 2349,
+    "popolazione": 2356,
     "superficie": 15.5119,
     "coordinate": {
       "lat": 42.3836792,
@@ -1683,7 +1683,7 @@
       "01030"
     ],
     "capoluogo": false,
-    "popolazione": 3959,
+    "popolazione": 3962,
     "superficie": 28.7397,
     "coordinate": {
       "lat": 42.4184269,
@@ -1714,7 +1714,7 @@
       "01010"
     ],
     "capoluogo": false,
-    "popolazione": 2147,
+    "popolazione": 2154,
     "superficie": 44.6465,
     "coordinate": {
       "lat": 42.2159456,
@@ -1745,7 +1745,7 @@
       "01019"
     ],
     "capoluogo": false,
-    "popolazione": 13370,
+    "popolazione": 13332,
     "superficie": 113.1904,
     "coordinate": {
       "lat": 42.3209049,
@@ -1776,7 +1776,7 @@
       "01039"
     ],
     "capoluogo": false,
-    "popolazione": 4260,
+    "popolazione": 4254,
     "superficie": 20.3244,
     "coordinate": {
       "lat": 42.3837383,
@@ -1807,7 +1807,7 @@
       "01100"
     ],
     "capoluogo": true,
-    "popolazione": 66767,
+    "popolazione": 66799,
     "superficie": 406.0012,
     "coordinate": {
       "lat": 42.416936,
@@ -1838,7 +1838,7 @@
       "01030"
     ],
     "capoluogo": false,
-    "popolazione": 5221,
+    "popolazione": 5222,
     "superficie": 30.3657,
     "coordinate": {
       "lat": 42.4703096,
@@ -1869,7 +1869,7 @@
       "02011"
     ],
     "capoluogo": false,
-    "popolazione": 493,
+    "popolazione": 494,
     "superficie": 87.1008,
     "coordinate": {
       "lat": 42.7133138,
@@ -1900,7 +1900,7 @@
       "02012"
     ],
     "capoluogo": false,
-    "popolazione": 2146,
+    "popolazione": 2140,
     "superficie": 174.8661,
     "coordinate": {
       "lat": 42.6270392,
@@ -1931,7 +1931,7 @@
       "02013"
     ],
     "capoluogo": false,
-    "popolazione": 2238,
+    "popolazione": 2236,
     "superficie": 63.8122,
     "coordinate": {
       "lat": 42.4166519,
@@ -1993,7 +1993,7 @@
       "02020"
     ],
     "capoluogo": false,
-    "popolazione": 653,
+    "popolazione": 650,
     "superficie": 23.5906,
     "coordinate": {
       "lat": 42.3179583,
@@ -2024,7 +2024,7 @@
       "02010"
     ],
     "capoluogo": false,
-    "popolazione": 573,
+    "popolazione": 574,
     "superficie": 47.88,
     "coordinate": {
       "lat": 42.5120626,
@@ -2055,7 +2055,7 @@
       "02021"
     ],
     "capoluogo": false,
-    "popolazione": 4210,
+    "popolazione": 4208,
     "superficie": 145.3195,
     "coordinate": {
       "lat": 42.1928238,
@@ -2086,7 +2086,7 @@
       "02010"
     ],
     "capoluogo": false,
-    "popolazione": 901,
+    "popolazione": 898,
     "superficie": 18.0325,
     "coordinate": {
       "lat": 42.4056768,
@@ -2117,7 +2117,7 @@
       "02014"
     ],
     "capoluogo": false,
-    "popolazione": 2386,
+    "popolazione": 2375,
     "superficie": 37.5738,
     "coordinate": {
       "lat": 42.4682146,
@@ -2148,7 +2148,7 @@
       "02040"
     ],
     "capoluogo": false,
-    "popolazione": 1657,
+    "popolazione": 1651,
     "superficie": 10.3805,
     "coordinate": {
       "lat": 42.3061611,
@@ -2179,7 +2179,7 @@
       "02030"
     ],
     "capoluogo": false,
-    "popolazione": 678,
+    "popolazione": 675,
     "superficie": 14.501,
     "coordinate": {
       "lat": 42.2519188,
@@ -2210,7 +2210,7 @@
       "02041"
     ],
     "capoluogo": false,
-    "popolazione": 1215,
+    "popolazione": 1214,
     "superficie": 25.3395,
     "coordinate": {
       "lat": 42.3379368,
@@ -2241,7 +2241,7 @@
       "02020"
     ],
     "capoluogo": false,
-    "popolazione": 271,
+    "popolazione": 270,
     "superficie": 15.1712,
     "coordinate": {
       "lat": 42.2148863,
@@ -2272,7 +2272,7 @@
       "02031"
     ],
     "capoluogo": false,
-    "popolazione": 987,
+    "popolazione": 973,
     "superficie": 9.0458,
     "coordinate": {
       "lat": 42.2319246,
@@ -2303,7 +2303,7 @@
       "02010"
     ],
     "capoluogo": false,
-    "popolazione": 1156,
+    "popolazione": 1155,
     "superficie": 31.7185,
     "coordinate": {
       "lat": 42.3948143,
@@ -2334,7 +2334,7 @@
       "02015"
     ],
     "capoluogo": false,
-    "popolazione": 6400,
+    "popolazione": 6393,
     "superficie": 70.9389,
     "coordinate": {
       "lat": 42.3864345,
@@ -2365,7 +2365,7 @@
       "02010"
     ],
     "capoluogo": false,
-    "popolazione": 374,
+    "popolazione": 376,
     "superficie": 59.481,
     "coordinate": {
       "lat": 42.617499,
@@ -2396,7 +2396,7 @@
       "02022"
     ],
     "capoluogo": false,
-    "popolazione": 369,
+    "popolazione": 367,
     "superficie": 22.7677,
     "coordinate": {
       "lat": 42.1361438,
@@ -2458,7 +2458,7 @@
       "02020"
     ],
     "capoluogo": false,
-    "popolazione": 133,
+    "popolazione": 132,
     "superficie": 10.3414,
     "coordinate": {
       "lat": 42.1754281,
@@ -2489,7 +2489,7 @@
       "02042"
     ],
     "capoluogo": false,
-    "popolazione": 1575,
+    "popolazione": 1567,
     "superficie": 26.5495,
     "coordinate": {
       "lat": 42.3355572,
@@ -2520,7 +2520,7 @@
       "02010"
     ],
     "capoluogo": false,
-    "popolazione": 465,
+    "popolazione": 464,
     "superficie": 12.4446,
     "coordinate": {
       "lat": 42.4988945,
@@ -2551,7 +2551,7 @@
       "02020"
     ],
     "capoluogo": false,
-    "popolazione": 282,
+    "popolazione": 277,
     "superficie": 21.2146,
     "coordinate": {
       "lat": 42.3232975,
@@ -2613,7 +2613,7 @@
       "02043"
     ],
     "capoluogo": false,
-    "popolazione": 3657,
+    "popolazione": 3642,
     "superficie": 53.2213,
     "coordinate": {
       "lat": 42.4108288,
@@ -2644,7 +2644,7 @@
       "02040"
     ],
     "capoluogo": false,
-    "popolazione": 517,
+    "popolazione": 518,
     "superficie": 37.1225,
     "coordinate": {
       "lat": 42.4060405,
@@ -2675,7 +2675,7 @@
       "02032"
     ],
     "capoluogo": false,
-    "popolazione": 13968,
+    "popolazione": 13975,
     "superficie": 54.5651,
     "coordinate": {
       "lat": 42.2098511,
@@ -2706,7 +2706,7 @@
       "02023"
     ],
     "capoluogo": false,
-    "popolazione": 1151,
+    "popolazione": 1147,
     "superficie": 100.5535,
     "coordinate": {
       "lat": 42.264747,
@@ -2737,7 +2737,7 @@
       "02044"
     ],
     "capoluogo": false,
-    "popolazione": 3230,
+    "popolazione": 3196,
     "superficie": 17.6494,
     "coordinate": {
       "lat": 42.2980132,
@@ -2768,7 +2768,7 @@
       "02030"
     ],
     "capoluogo": false,
-    "popolazione": 733,
+    "popolazione": 722,
     "superficie": 4.3276,
     "coordinate": {
       "lat": 42.2297305,
@@ -2830,7 +2830,7 @@
       "02010"
     ],
     "capoluogo": false,
-    "popolazione": 342,
+    "popolazione": 344,
     "superficie": 11.9433,
     "coordinate": {
       "lat": 42.525694,
@@ -2861,7 +2861,7 @@
       "02016"
     ],
     "capoluogo": false,
-    "popolazione": 2019,
+    "popolazione": 2003,
     "superficie": 204.0404,
     "coordinate": {
       "lat": 42.561448,
@@ -2892,7 +2892,7 @@
       "02020"
     ],
     "capoluogo": false,
-    "popolazione": 510,
+    "popolazione": 513,
     "superficie": 34.1359,
     "coordinate": {
       "lat": 42.3216568,
@@ -2923,7 +2923,7 @@
       "02046"
     ],
     "capoluogo": false,
-    "popolazione": 3457,
+    "popolazione": 3442,
     "superficie": 43.0811,
     "coordinate": {
       "lat": 42.361671,
@@ -2985,7 +2985,7 @@
       "02010"
     ],
     "capoluogo": false,
-    "popolazione": 119,
+    "popolazione": 120,
     "superficie": 36.8852,
     "coordinate": {
       "lat": 42.451859,
@@ -3016,7 +3016,7 @@
       "02040"
     ],
     "capoluogo": false,
-    "popolazione": 504,
+    "popolazione": 506,
     "superficie": 10.6802,
     "coordinate": {
       "lat": 42.2480356,
@@ -3047,7 +3047,7 @@
       "02040"
     ],
     "capoluogo": false,
-    "popolazione": 398,
+    "popolazione": 395,
     "superficie": 12.8491,
     "coordinate": {
       "lat": 42.3854427,
@@ -3078,7 +3078,7 @@
       "02040"
     ],
     "capoluogo": false,
-    "popolazione": 844,
+    "popolazione": 839,
     "superficie": 20.0114,
     "coordinate": {
       "lat": 42.3655121,
@@ -3109,7 +3109,7 @@
       "02033"
     ],
     "capoluogo": false,
-    "popolazione": 1128,
+    "popolazione": 1133,
     "superficie": 18.9845,
     "coordinate": {
       "lat": 42.2321604,
@@ -3171,7 +3171,7 @@
       "02040"
     ],
     "capoluogo": false,
-    "popolazione": 664,
+    "popolazione": 662,
     "superficie": 30.7763,
     "coordinate": {
       "lat": 42.3280101,
@@ -3202,7 +3202,7 @@
       "02034"
     ],
     "capoluogo": false,
-    "popolazione": 4109,
+    "popolazione": 4111,
     "superficie": 38.3407,
     "coordinate": {
       "lat": 42.2445811,
@@ -3233,7 +3233,7 @@
       "02010"
     ],
     "capoluogo": false,
-    "popolazione": 334,
+    "popolazione": 331,
     "superficie": 15.6782,
     "coordinate": {
       "lat": 42.5255752,
@@ -3264,7 +3264,7 @@
       "02020"
     ],
     "capoluogo": false,
-    "popolazione": 207,
+    "popolazione": 206,
     "superficie": 8.6462,
     "coordinate": {
       "lat": 42.1566551,
@@ -3295,7 +3295,7 @@
       "02035"
     ],
     "capoluogo": false,
-    "popolazione": 379,
+    "popolazione": 381,
     "superficie": 24.7047,
     "coordinate": {
       "lat": 42.1317291,
@@ -3326,7 +3326,7 @@
       "02020"
     ],
     "capoluogo": false,
-    "popolazione": 155,
+    "popolazione": 154,
     "superficie": 9.4446,
     "coordinate": {
       "lat": 42.1892036,
@@ -3357,7 +3357,7 @@
       "02024"
     ],
     "capoluogo": false,
-    "popolazione": 1797,
+    "popolazione": 1791,
     "superficie": 94.8586,
     "coordinate": {
       "lat": 42.2061837,
@@ -3388,7 +3388,7 @@
       "02025"
     ],
     "capoluogo": false,
-    "popolazione": 1014,
+    "popolazione": 1006,
     "superficie": 103.1298,
     "coordinate": {
       "lat": 42.2945189,
@@ -3419,7 +3419,7 @@
       "02018"
     ],
     "capoluogo": false,
-    "popolazione": 1957,
+    "popolazione": 1951,
     "superficie": 22.327,
     "coordinate": {
       "lat": 42.5019017,
@@ -3450,7 +3450,7 @@
       "02040"
     ],
     "capoluogo": false,
-    "popolazione": 1303,
+    "popolazione": 1280,
     "superficie": 14.9115,
     "coordinate": {
       "lat": 42.2948169,
@@ -3481,7 +3481,7 @@
       "02047"
     ],
     "capoluogo": false,
-    "popolazione": 6081,
+    "popolazione": 6019,
     "superficie": 25.9254,
     "coordinate": {
       "lat": 42.2643456,
@@ -3512,7 +3512,7 @@
       "02037"
     ],
     "capoluogo": false,
-    "popolazione": 2795,
+    "popolazione": 2784,
     "superficie": 26.7117,
     "coordinate": {
       "lat": 42.2016674,
@@ -3543,7 +3543,7 @@
       "02030"
     ],
     "capoluogo": false,
-    "popolazione": 2582,
+    "popolazione": 2572,
     "superficie": 16.3173,
     "coordinate": {
       "lat": 42.2160119,
@@ -3574,7 +3574,7 @@
       "02030"
     ],
     "capoluogo": false,
-    "popolazione": 563,
+    "popolazione": 560,
     "superficie": 8.943,
     "coordinate": {
       "lat": 42.252379,
@@ -3605,7 +3605,7 @@
       "02019"
     ],
     "capoluogo": false,
-    "popolazione": 518,
+    "popolazione": 516,
     "superficie": 66.0168,
     "coordinate": {
       "lat": 42.5234953,
@@ -3667,7 +3667,7 @@
       "02100"
     ],
     "capoluogo": true,
-    "popolazione": 44866,
+    "popolazione": 44884,
     "superficie": 206.5099,
     "coordinate": {
       "lat": 42.4029535,
@@ -3698,7 +3698,7 @@
       "02010"
     ],
     "capoluogo": false,
-    "popolazione": 1121,
+    "popolazione": 1117,
     "superficie": 27.0231,
     "coordinate": {
       "lat": 42.5162241,
@@ -3729,7 +3729,7 @@
       "02040"
     ],
     "capoluogo": false,
-    "popolazione": 542,
+    "popolazione": 544,
     "superficie": 16.7513,
     "coordinate": {
       "lat": 42.320871,
@@ -3760,7 +3760,7 @@
       "02026"
     ],
     "capoluogo": false,
-    "popolazione": 801,
+    "popolazione": 809,
     "superficie": 49.8403,
     "coordinate": {
       "lat": 42.2740341,
@@ -3822,7 +3822,7 @@
       "02038"
     ],
     "capoluogo": false,
-    "popolazione": 3347,
+    "popolazione": 3333,
     "superficie": 63.4658,
     "coordinate": {
       "lat": 42.165136,
@@ -3853,7 +3853,7 @@
       "02040"
     ],
     "capoluogo": false,
-    "popolazione": 1117,
+    "popolazione": 1107,
     "superficie": 7.8618,
     "coordinate": {
       "lat": 42.3198227,
@@ -3884,7 +3884,7 @@
       "02048"
     ],
     "capoluogo": false,
-    "popolazione": 2205,
+    "popolazione": 2188,
     "superficie": 11.7244,
     "coordinate": {
       "lat": 42.2975572,
@@ -3915,7 +3915,7 @@
       "02040"
     ],
     "capoluogo": false,
-    "popolazione": 1369,
+    "popolazione": 1359,
     "superficie": 19.8394,
     "coordinate": {
       "lat": 42.3560092,
@@ -3946,7 +3946,7 @@
       "02039"
     ],
     "capoluogo": false,
-    "popolazione": 1050,
+    "popolazione": 1043,
     "superficie": 11.3668,
     "coordinate": {
       "lat": 42.2125022,
@@ -3977,7 +3977,7 @@
       "02030"
     ],
     "capoluogo": false,
-    "popolazione": 1283,
+    "popolazione": 1287,
     "superficie": 25.7919,
     "coordinate": {
       "lat": 42.2607027,
@@ -4008,7 +4008,7 @@
       "02049"
     ],
     "capoluogo": false,
-    "popolazione": 1209,
+    "popolazione": 1204,
     "superficie": 26.2588,
     "coordinate": {
       "lat": 42.3531536,
@@ -4070,7 +4070,7 @@
       "02040"
     ],
     "capoluogo": false,
-    "popolazione": 214,
+    "popolazione": 211,
     "superficie": 9.0818,
     "coordinate": {
       "lat": 42.3859598,
@@ -4101,7 +4101,7 @@
       "02020"
     ],
     "capoluogo": false,
-    "popolazione": 148,
+    "popolazione": 149,
     "superficie": 24.8066,
     "coordinate": {
       "lat": 42.2396846,
@@ -4132,7 +4132,7 @@
       "00021"
     ],
     "capoluogo": false,
-    "popolazione": 1403,
+    "popolazione": 1396,
     "superficie": 14.9986,
     "coordinate": {
       "lat": 41.8840011,
@@ -4163,7 +4163,7 @@
       "00020"
     ],
     "capoluogo": false,
-    "popolazione": 1679,
+    "popolazione": 1673,
     "superficie": 9.6772,
     "coordinate": {
       "lat": 41.9820617,
@@ -4194,7 +4194,7 @@
       "00041"
     ],
     "capoluogo": false,
-    "popolazione": 39706,
+    "popolazione": 39765,
     "superficie": 23.3512,
     "coordinate": {
       "lat": 41.7289918,
@@ -4225,7 +4225,7 @@
       "00051"
     ],
     "capoluogo": false,
-    "popolazione": 3772,
+    "popolazione": 3754,
     "superficie": 92.1489,
     "coordinate": {
       "lat": 42.1563624,
@@ -4256,7 +4256,7 @@
       "00061"
     ],
     "capoluogo": false,
-    "popolazione": 19037,
+    "popolazione": 19024,
     "superficie": 75.0529,
     "coordinate": {
       "lat": 42.0927965,
@@ -4287,7 +4287,7 @@
       "00022"
     ],
     "capoluogo": false,
-    "popolazione": 841,
+    "popolazione": 842,
     "superficie": 15.9575,
     "coordinate": {
       "lat": 42.0092588,
@@ -4318,7 +4318,7 @@
       "00042"
     ],
     "capoluogo": false,
-    "popolazione": 60063,
+    "popolazione": 60021,
     "superficie": 44.0142,
     "coordinate": {
       "lat": 41.4481539,
@@ -4349,7 +4349,7 @@
       "00020"
     ],
     "capoluogo": false,
-    "popolazione": 1245,
+    "popolazione": 1244,
     "superficie": 28.3361,
     "coordinate": {
       "lat": 41.8797197,
@@ -4380,7 +4380,7 @@
       "00072"
     ],
     "capoluogo": false,
-    "popolazione": 17938,
+    "popolazione": 17873,
     "superficie": 18.6809,
     "coordinate": {
       "lat": 41.7198306,
@@ -4411,7 +4411,7 @@
       "00023"
     ],
     "capoluogo": false,
-    "popolazione": 1347,
+    "popolazione": 1348,
     "superficie": 12.1713,
     "coordinate": {
       "lat": 42.0415089,
@@ -4442,7 +4442,7 @@
       "00031"
     ],
     "capoluogo": false,
-    "popolazione": 13676,
+    "popolazione": 13681,
     "superficie": 54.743,
     "coordinate": {
       "lat": 41.7398497,
@@ -4473,7 +4473,7 @@
       "00030"
     ],
     "capoluogo": false,
-    "popolazione": 2578,
+    "popolazione": 2583,
     "superficie": 18.4049,
     "coordinate": {
       "lat": 41.8819292,
@@ -4504,7 +4504,7 @@
       "00062"
     ],
     "capoluogo": false,
-    "popolazione": 18349,
+    "popolazione": 18292,
     "superficie": 142.6922,
     "coordinate": {
       "lat": 42.1036486,
@@ -4566,7 +4566,7 @@
       "00063"
     ],
     "capoluogo": false,
-    "popolazione": 10987,
+    "popolazione": 11024,
     "superficie": 46.9492,
     "coordinate": {
       "lat": 42.1408192,
@@ -4597,7 +4597,7 @@
       "00060"
     ],
     "capoluogo": false,
-    "popolazione": 4164,
+    "popolazione": 4155,
     "superficie": 36.8853,
     "coordinate": {
       "lat": 42.1366089,
@@ -4628,7 +4628,7 @@
       "00020"
     ],
     "capoluogo": false,
-    "popolazione": 343,
+    "popolazione": 342,
     "superficie": 7.4521,
     "coordinate": {
       "lat": 41.9425244,
@@ -4659,7 +4659,7 @@
       "00060"
     ],
     "capoluogo": false,
-    "popolazione": 11071,
+    "popolazione": 11008,
     "superficie": 29.5408,
     "coordinate": {
       "lat": 42.1401047,
@@ -4690,7 +4690,7 @@
       "00030"
     ],
     "capoluogo": false,
-    "popolazione": 310,
+    "popolazione": 308,
     "superficie": 20.3372,
     "coordinate": {
       "lat": 41.8621507,
@@ -4721,7 +4721,7 @@
       "00032"
     ],
     "capoluogo": false,
-    "popolazione": 3911,
+    "popolazione": 3910,
     "superficie": 85.9683,
     "coordinate": {
       "lat": 41.6044244,
@@ -4752,7 +4752,7 @@
       "00010"
     ],
     "capoluogo": false,
-    "popolazione": 610,
+    "popolazione": 612,
     "superficie": 5.3435,
     "coordinate": {
       "lat": 41.9057807,
@@ -4783,7 +4783,7 @@
       "00073"
     ],
     "capoluogo": false,
-    "popolazione": 8536,
+    "popolazione": 8519,
     "superficie": 14.0368,
     "coordinate": {
       "lat": 41.7466783,
@@ -4814,7 +4814,7 @@
       "00024"
     ],
     "capoluogo": false,
-    "popolazione": 7022,
+    "popolazione": 7019,
     "superficie": 29.0447,
     "coordinate": {
       "lat": 41.9757362,
@@ -4845,7 +4845,7 @@
       "00060"
     ],
     "capoluogo": false,
-    "popolazione": 8610,
+    "popolazione": 8570,
     "superficie": 30.4692,
     "coordinate": {
       "lat": 42.1253704,
@@ -4876,7 +4876,7 @@
       "00030"
     ],
     "capoluogo": false,
-    "popolazione": 838,
+    "popolazione": 839,
     "superficie": 15.1274,
     "coordinate": {
       "lat": 41.8461644,
@@ -4907,7 +4907,7 @@
       "00033"
     ],
     "capoluogo": false,
-    "popolazione": 10935,
+    "popolazione": 10930,
     "superficie": 18.2742,
     "coordinate": {
       "lat": 41.8172951,
@@ -4938,7 +4938,7 @@
       "00020"
     ],
     "capoluogo": false,
-    "popolazione": 1075,
+    "popolazione": 1070,
     "superficie": 11.9423,
     "coordinate": {
       "lat": 41.9444239,
@@ -4969,7 +4969,7 @@
       "00020"
     ],
     "capoluogo": false,
-    "popolazione": 453,
+    "popolazione": 431,
     "superficie": 31.8571,
     "coordinate": {
       "lat": 41.9881479,
@@ -5000,7 +5000,7 @@
       "00052"
     ],
     "capoluogo": false,
-    "popolazione": 38206,
+    "popolazione": 38212,
     "superficie": 134.9465,
     "coordinate": {
       "lat": 41.9982737,
@@ -5031,7 +5031,7 @@
       "00020"
     ],
     "capoluogo": false,
-    "popolazione": 1248,
+    "popolazione": 1246,
     "superficie": 18.7927,
     "coordinate": {
       "lat": 41.9613475,
@@ -5062,7 +5062,7 @@
       "00020"
     ],
     "capoluogo": false,
-    "popolazione": 579,
+    "popolazione": 580,
     "superficie": 10.3871,
     "coordinate": {
       "lat": 42.0501521,
@@ -5093,7 +5093,7 @@
       "00053"
     ],
     "capoluogo": false,
-    "popolazione": 51359,
+    "popolazione": 51308,
     "superficie": 74.9031,
     "coordinate": {
       "lat": 42.091653,
@@ -5155,7 +5155,7 @@
       "00034"
     ],
     "capoluogo": false,
-    "popolazione": 20381,
+    "popolazione": 20345,
     "superficie": 26.7795,
     "coordinate": {
       "lat": 41.7302146,
@@ -5186,7 +5186,7 @@
       "00030"
     ],
     "capoluogo": false,
-    "popolazione": 4226,
+    "popolazione": 4224,
     "superficie": 3.6538,
     "coordinate": {
       "lat": 41.8342395,
@@ -5217,7 +5217,7 @@
       "00065"
     ],
     "capoluogo": false,
-    "popolazione": 16893,
+    "popolazione": 16788,
     "superficie": 41.2773,
     "coordinate": {
       "lat": 42.1718937,
@@ -5279,7 +5279,7 @@
       "00060"
     ],
     "capoluogo": false,
-    "popolazione": 13925,
+    "popolazione": 13908,
     "superficie": 31.3912,
     "coordinate": {
       "lat": 42.0798882,
@@ -5310,7 +5310,7 @@
       "00044"
     ],
     "capoluogo": false,
-    "popolazione": 22948,
+    "popolazione": 22936,
     "superficie": 22.4823,
     "coordinate": {
       "lat": 41.8062361,
@@ -5341,7 +5341,7 @@
       "00010"
     ],
     "capoluogo": false,
-    "popolazione": 6578,
+    "popolazione": 6572,
     "superficie": 25.7183,
     "coordinate": {
       "lat": 41.8715415,
@@ -5372,7 +5372,7 @@
       "00030"
     ],
     "capoluogo": false,
-    "popolazione": 1854,
+    "popolazione": 1856,
     "superficie": 15.1575,
     "coordinate": {
       "lat": 41.698056,
@@ -5403,7 +5403,7 @@
       "00030"
     ],
     "capoluogo": false,
-    "popolazione": 5737,
+    "popolazione": 5741,
     "superficie": 31.5266,
     "coordinate": {
       "lat": 41.8332942,
@@ -5434,7 +5434,7 @@
       "00045"
     ],
     "capoluogo": false,
-    "popolazione": 22329,
+    "popolazione": 22279,
     "superficie": 17.6377,
     "coordinate": {
       "lat": 41.7069368,
@@ -5496,7 +5496,7 @@
       "00030"
     ],
     "capoluogo": false,
-    "popolazione": 649,
+    "popolazione": 646,
     "superficie": 26.1172,
     "coordinate": {
       "lat": 41.6560026,
@@ -5527,7 +5527,7 @@
       "00046"
     ],
     "capoluogo": false,
-    "popolazione": 20345,
+    "popolazione": 20351,
     "superficie": 18.1254,
     "coordinate": {
       "lat": 41.7887082,
@@ -5558,7 +5558,7 @@
       "00012"
     ],
     "capoluogo": false,
-    "popolazione": 89420,
+    "popolazione": 89219,
     "superficie": 79.8803,
     "coordinate": {
       "lat": 41.9998153,
@@ -5620,7 +5620,7 @@
       "00030"
     ],
     "capoluogo": false,
-    "popolazione": 6409,
+    "popolazione": 6423,
     "superficie": 11.7294,
     "coordinate": {
       "lat": 41.7857263,
@@ -5651,7 +5651,7 @@
       "00075"
     ],
     "capoluogo": false,
-    "popolazione": 12897,
+    "popolazione": 12910,
     "superficie": 44.0187,
     "coordinate": {
       "lat": 41.6756604,
@@ -5682,7 +5682,7 @@
       "00026"
     ],
     "capoluogo": false,
-    "popolazione": 988,
+    "popolazione": 979,
     "superficie": 18.1105,
     "coordinate": {
       "lat": 42.0741572,
@@ -5713,7 +5713,7 @@
       "00060"
     ],
     "capoluogo": false,
-    "popolazione": 1379,
+    "popolazione": 1380,
     "superficie": 20.3639,
     "coordinate": {
       "lat": 42.1597059,
@@ -5744,7 +5744,7 @@
       "00020"
     ],
     "capoluogo": false,
-    "popolazione": 931,
+    "popolazione": 930,
     "superficie": 13.9068,
     "coordinate": {
       "lat": 42.0318559,
@@ -5775,7 +5775,7 @@
       "00066"
     ],
     "capoluogo": false,
-    "popolazione": 7838,
+    "popolazione": 7817,
     "superficie": 24.1417,
     "coordinate": {
       "lat": 42.1300619,
@@ -5837,7 +5837,7 @@
       "00010"
     ],
     "capoluogo": false,
-    "popolazione": 7160,
+    "popolazione": 7097,
     "superficie": 15.4916,
     "coordinate": {
       "lat": 42.0234676,
@@ -5868,7 +5868,7 @@
       "00047"
     ],
     "capoluogo": false,
-    "popolazione": 46667,
+    "popolazione": 46649,
     "superficie": 23.7724,
     "coordinate": {
       "lat": 41.769633,
@@ -5899,7 +5899,7 @@
       "00060"
     ],
     "capoluogo": false,
-    "popolazione": 2935,
+    "popolazione": 2945,
     "superficie": 29.1704,
     "coordinate": {
       "lat": 42.2044023,
@@ -5930,7 +5930,7 @@
       "00013"
     ],
     "capoluogo": false,
-    "popolazione": 22615,
+    "popolazione": 22510,
     "superficie": 24.5454,
     "coordinate": {
       "lat": 42.0343275,
@@ -5961,7 +5961,7 @@
       "00077"
     ],
     "capoluogo": false,
-    "popolazione": 11633,
+    "popolazione": 11511,
     "superficie": 24.7636,
     "coordinate": {
       "lat": 41.8082029,
@@ -5992,7 +5992,7 @@
       "00010"
     ],
     "capoluogo": false,
-    "popolazione": 1150,
+    "popolazione": 1152,
     "superficie": 16.6235,
     "coordinate": {
       "lat": 42.1104296,
@@ -6023,7 +6023,7 @@
       "00030"
     ],
     "capoluogo": false,
-    "popolazione": 2003,
+    "popolazione": 1989,
     "superficie": 35.5435,
     "coordinate": {
       "lat": 41.6495083,
@@ -6054,7 +6054,7 @@
       "00010"
     ],
     "capoluogo": false,
-    "popolazione": 5098,
+    "popolazione": 5095,
     "superficie": 45.6587,
     "coordinate": {
       "lat": 42.1353082,
@@ -6085,7 +6085,7 @@
       "00078"
     ],
     "capoluogo": false,
-    "popolazione": 8597,
+    "popolazione": 8596,
     "superficie": 9.1056,
     "coordinate": {
       "lat": 41.8157504,
@@ -6116,7 +6116,7 @@
       "00015"
     ],
     "capoluogo": false,
-    "popolazione": 41185,
+    "popolazione": 41162,
     "superficie": 40.8926,
     "coordinate": {
       "lat": 42.0516432,
@@ -6147,7 +6147,7 @@
       "00010"
     ],
     "capoluogo": false,
-    "popolazione": 1908,
+    "popolazione": 1907,
     "superficie": 23.3799,
     "coordinate": {
       "lat": 42.1372884,
@@ -6178,7 +6178,7 @@
       "00010"
     ],
     "capoluogo": false,
-    "popolazione": 2373,
+    "popolazione": 2354,
     "superficie": 19.6832,
     "coordinate": {
       "lat": 42.1168502,
@@ -6209,7 +6209,7 @@
       "00067"
     ],
     "capoluogo": false,
-    "popolazione": 8553,
+    "popolazione": 8539,
     "superficie": 24.109,
     "coordinate": {
       "lat": 42.1434185,
@@ -6240,7 +6240,7 @@
       "00060"
     ],
     "capoluogo": false,
-    "popolazione": 1298,
+    "popolazione": 1295,
     "superficie": 12.4492,
     "coordinate": {
       "lat": 42.2284823,
@@ -6271,7 +6271,7 @@
       "00074"
     ],
     "capoluogo": false,
-    "popolazione": 1854,
+    "popolazione": 1861,
     "superficie": 7.2027,
     "coordinate": {
       "lat": 41.7200661,
@@ -6302,7 +6302,7 @@
       "00017"
     ],
     "capoluogo": false,
-    "popolazione": 1961,
+    "popolazione": 1955,
     "superficie": 17.2728,
     "coordinate": {
       "lat": 42.1610863,
@@ -6333,7 +6333,7 @@
       "00048"
     ],
     "capoluogo": false,
-    "popolazione": 48111,
+    "popolazione": 48130,
     "superficie": 71.6073,
     "coordinate": {
       "lat": 41.4574894,
@@ -6364,7 +6364,7 @@
       "00035"
     ],
     "capoluogo": false,
-    "popolazione": 6292,
+    "popolazione": 6305,
     "superficie": 25.8396,
     "coordinate": {
       "lat": 41.8601745,
@@ -6395,7 +6395,7 @@
       "00036"
     ],
     "capoluogo": false,
-    "popolazione": 22110,
+    "popolazione": 22057,
     "superficie": 46.6886,
     "coordinate": {
       "lat": 41.8394082,
@@ -6426,7 +6426,7 @@
       "00018"
     ],
     "capoluogo": false,
-    "popolazione": 13157,
+    "popolazione": 13166,
     "superficie": 75.9972,
     "coordinate": {
       "lat": 42.0670099,
@@ -6488,7 +6488,7 @@
       "00020"
     ],
     "capoluogo": false,
-    "popolazione": 711,
+    "popolazione": 714,
     "superficie": 12.8428,
     "coordinate": {
       "lat": 41.908219,
@@ -6519,7 +6519,7 @@
       "00010"
     ],
     "capoluogo": false,
-    "popolazione": 2233,
+    "popolazione": 2224,
     "superficie": 22.1028,
     "coordinate": {
       "lat": 41.8871893,
@@ -6550,7 +6550,7 @@
       "00071"
     ],
     "capoluogo": false,
-    "popolazione": 64970,
+    "popolazione": 64846,
     "superficie": 86.5875,
     "coordinate": {
       "lat": 41.6692252,
@@ -6581,7 +6581,7 @@
       "00060"
     ],
     "capoluogo": false,
-    "popolazione": 1265,
+    "popolazione": 1259,
     "superficie": 19.8512,
     "coordinate": {
       "lat": 42.2580297,
@@ -6612,7 +6612,7 @@
       "00060"
     ],
     "capoluogo": false,
-    "popolazione": 10494,
+    "popolazione": 10465,
     "superficie": 25.2674,
     "coordinate": {
       "lat": 42.0895698,
@@ -6643,7 +6643,7 @@
       "00068"
     ],
     "capoluogo": false,
-    "popolazione": 10170,
+    "popolazione": 10179,
     "superficie": 39.0611,
     "coordinate": {
       "lat": 42.2100619,
@@ -6674,7 +6674,7 @@
       "00020"
     ],
     "capoluogo": false,
-    "popolazione": 750,
+    "popolazione": 751,
     "superficie": 12.3234,
     "coordinate": {
       "lat": 42.0614031,
@@ -6705,7 +6705,7 @@
       "00020"
     ],
     "capoluogo": false,
-    "popolazione": 170,
+    "popolazione": 171,
     "superficie": 15.6066,
     "coordinate": {
       "lat": 41.9570445,
@@ -6767,7 +6767,7 @@
       "00040"
     ],
     "capoluogo": false,
-    "popolazione": 17989,
+    "popolazione": 17860,
     "superficie": 40.0384,
     "coordinate": {
       "lat": 41.7594841,
@@ -6798,7 +6798,7 @@
       "00020"
     ],
     "capoluogo": false,
-    "popolazione": 246,
+    "popolazione": 243,
     "superficie": 8.2578,
     "coordinate": {
       "lat": 42.050086,
@@ -6829,7 +6829,7 @@
       "00079"
     ],
     "capoluogo": false,
-    "popolazione": 12130,
+    "popolazione": 12131,
     "superficie": 28.5937,
     "coordinate": {
       "lat": 41.7943761,
@@ -6860,7 +6860,7 @@
       "00030"
     ],
     "capoluogo": false,
-    "popolazione": 906,
+    "popolazione": 905,
     "superficie": 9.8011,
     "coordinate": {
       "lat": 41.9106619,
@@ -6891,7 +6891,7 @@
       "00030"
     ],
     "capoluogo": false,
-    "popolazione": 639,
+    "popolazione": 638,
     "superficie": 10.4871,
     "coordinate": {
       "lat": 41.874056,
@@ -6994,7 +6994,7 @@
       "00199"
     ],
     "capoluogo": true,
-    "popolazione": 2745062,
+    "popolazione": 2749047,
     "superficie": 1288.6696,
     "coordinate": {
       "lat": 41.892984,
@@ -7025,7 +7025,7 @@
       "00027"
     ],
     "capoluogo": false,
-    "popolazione": 1232,
+    "popolazione": 1233,
     "superficie": 8.4529,
     "coordinate": {
       "lat": 42.0255457,
@@ -7056,7 +7056,7 @@
       "00060"
     ],
     "capoluogo": false,
-    "popolazione": 7512,
+    "popolazione": 7496,
     "superficie": 28.479,
     "coordinate": {
       "lat": 42.1060963,
@@ -7087,7 +7087,7 @@
       "00020"
     ],
     "capoluogo": false,
-    "popolazione": 833,
+    "popolazione": 829,
     "superficie": 8.592,
     "coordinate": {
       "lat": 41.9862256,
@@ -7118,7 +7118,7 @@
       "00010"
     ],
     "capoluogo": false,
-    "popolazione": 1385,
+    "popolazione": 1389,
     "superficie": 35.409,
     "coordinate": {
       "lat": 41.9180986,
@@ -7149,7 +7149,7 @@
       "00010"
     ],
     "capoluogo": false,
-    "popolazione": 2804,
+    "popolazione": 2821,
     "superficie": 42.5328,
     "coordinate": {
       "lat": 42.0124208,
@@ -7180,7 +7180,7 @@
       "00058"
     ],
     "capoluogo": false,
-    "popolazione": 18445,
+    "popolazione": 18416,
     "superficie": 48.9153,
     "coordinate": {
       "lat": 42.0342507,
@@ -7211,7 +7211,7 @@
       "00010"
     ],
     "capoluogo": false,
-    "popolazione": 5066,
+    "popolazione": 5064,
     "superficie": 21.228,
     "coordinate": {
       "lat": 42.0340357,
@@ -7242,7 +7242,7 @@
       "00060"
     ],
     "capoluogo": false,
-    "popolazione": 3398,
+    "popolazione": 3391,
     "superficie": 43.1565,
     "coordinate": {
       "lat": 42.2343122,
@@ -7273,7 +7273,7 @@
       "00030"
     ],
     "capoluogo": false,
-    "popolazione": 3012,
+    "popolazione": 2987,
     "superficie": 12.6991,
     "coordinate": {
       "lat": 41.8825767,
@@ -7335,7 +7335,7 @@
       "00037"
     ],
     "capoluogo": false,
-    "popolazione": 8961,
+    "popolazione": 8966,
     "superficie": 60.8655,
     "coordinate": {
       "lat": 41.6913336,
@@ -7366,7 +7366,7 @@
       "00028"
     ],
     "capoluogo": false,
-    "popolazione": 8527,
+    "popolazione": 8507,
     "superficie": 62.7236,
     "coordinate": {
       "lat": 41.9241295,
@@ -7397,7 +7397,7 @@
       "00019"
     ],
     "capoluogo": false,
-    "popolazione": 55321,
+    "popolazione": 55235,
     "superficie": 67.9991,
     "coordinate": {
       "lat": 41.9636191,
@@ -7428,7 +7428,7 @@
       "00059"
     ],
     "capoluogo": false,
-    "popolazione": 4691,
+    "popolazione": 4679,
     "superficie": 167.9511,
     "coordinate": {
       "lat": 42.1492769,
@@ -7459,7 +7459,7 @@
       "00060"
     ],
     "capoluogo": false,
-    "popolazione": 1116,
+    "popolazione": 1117,
     "superficie": 10.7674,
     "coordinate": {
       "lat": 42.2367435,
@@ -7490,7 +7490,7 @@
       "00069"
     ],
     "capoluogo": false,
-    "popolazione": 5755,
+    "popolazione": 5752,
     "superficie": 38.8385,
     "coordinate": {
       "lat": 42.1563075,
@@ -7552,7 +7552,7 @@
       "00020"
     ],
     "capoluogo": false,
-    "popolazione": 260,
+    "popolazione": 267,
     "superficie": 16.5666,
     "coordinate": {
       "lat": 42.0842819,
@@ -7583,7 +7583,7 @@
       "00038"
     ],
     "capoluogo": false,
-    "popolazione": 15654,
+    "popolazione": 15608,
     "superficie": 41.0518,
     "coordinate": {
       "lat": 41.7768467,
@@ -7614,7 +7614,7 @@
       "00049"
     ],
     "capoluogo": false,
-    "popolazione": 53048,
+    "popolazione": 52893,
     "superficie": 118.3092,
     "coordinate": {
       "lat": 41.6866627,
@@ -7707,7 +7707,7 @@
       "00039"
     ],
     "capoluogo": false,
-    "popolazione": 18963,
+    "popolazione": 18931,
     "superficie": 28.1284,
     "coordinate": {
       "lat": 41.8397164,
@@ -7738,7 +7738,7 @@
       "00076"
     ],
     "capoluogo": false,
-    "popolazione": 13297,
+    "popolazione": 13268,
     "superficie": 22.6127,
     "coordinate": {
       "lat": 41.7280199,
@@ -7769,7 +7769,7 @@
       "00055"
     ],
     "capoluogo": false,
-    "popolazione": 40968,
+    "popolazione": 40846,
     "superficie": 26.2485,
     "coordinate": {
       "lat": 41.9549834,
@@ -7800,7 +7800,7 @@
       "00040"
     ],
     "capoluogo": false,
-    "popolazione": 51374,
+    "popolazione": 51419,
     "superficie": 72.0923,
     "coordinate": {
       "lat": 41.6104493,
@@ -7831,7 +7831,7 @@
       "00043"
     ],
     "capoluogo": false,
-    "popolazione": 38913,
+    "popolazione": 38867,
     "superficie": 13.3715,
     "coordinate": {
       "lat": 41.8028309,
@@ -7862,7 +7862,7 @@
       "00030"
     ],
     "capoluogo": false,
-    "popolazione": 16383,
+    "popolazione": 16340,
     "superficie": 23.2727,
     "coordinate": {
       "lat": 41.8198093,
@@ -7893,7 +7893,7 @@
       "00054"
     ],
     "capoluogo": false,
-    "popolazione": 83415,
+    "popolazione": 83083,
     "superficie": 214.5166,
     "coordinate": {
       "lat": 41.772519,
@@ -7924,7 +7924,7 @@
       "00013"
     ],
     "capoluogo": false,
-    "popolazione": 32787,
+    "popolazione": 32963,
     "superficie": 20.1069,
     "coordinate": {
       "lat": 41.9963655,
@@ -7955,7 +7955,7 @@
       "04011"
     ],
     "capoluogo": false,
-    "popolazione": 74697,
+    "popolazione": 74590,
     "superficie": 178.3375,
     "coordinate": {
       "lat": 41.5937112,
@@ -7986,7 +7986,7 @@
       "04010"
     ],
     "capoluogo": false,
-    "popolazione": 1432,
+    "popolazione": 1433,
     "superficie": 32.1459,
     "coordinate": {
       "lat": 41.5490106,
@@ -8048,7 +8048,7 @@
       "04021"
     ],
     "capoluogo": false,
-    "popolazione": 4010,
+    "popolazione": 4024,
     "superficie": 29.7721,
     "coordinate": {
       "lat": 41.300592,
@@ -8079,7 +8079,7 @@
       "04012"
     ],
     "capoluogo": false,
-    "popolazione": 36255,
+    "popolazione": 36230,
     "superficie": 143.883,
     "coordinate": {
       "lat": 41.5924722,
@@ -8110,7 +8110,7 @@
       "04010"
     ],
     "capoluogo": false,
-    "popolazione": 10465,
+    "popolazione": 10373,
     "superficie": 85.3076,
     "coordinate": {
       "lat": 41.643018,
@@ -8141,7 +8141,7 @@
       "04022"
     ],
     "capoluogo": false,
-    "popolazione": 40310,
+    "popolazione": 40227,
     "superficie": 144.5284,
     "coordinate": {
       "lat": 41.3561734,
@@ -8172,7 +8172,7 @@
       "04023"
     ],
     "capoluogo": false,
-    "popolazione": 36775,
+    "popolazione": 36731,
     "superficie": 74.2509,
     "coordinate": {
       "lat": 41.2557581,
@@ -8203,7 +8203,7 @@
       "04024"
     ],
     "capoluogo": false,
-    "popolazione": 18908,
+    "popolazione": 18940,
     "superficie": 29.2563,
     "coordinate": {
       "lat": 41.2134737,
@@ -8234,7 +8234,7 @@
       "04020"
     ],
     "capoluogo": false,
-    "popolazione": 10579,
+    "popolazione": 10520,
     "superficie": 101.2139,
     "coordinate": {
       "lat": 41.2910621,
@@ -8265,7 +8265,7 @@
       "04100"
     ],
     "capoluogo": true,
-    "popolazione": 127450,
+    "popolazione": 127169,
     "superficie": 278.0095,
     "coordinate": {
       "lat": 41.4678964,
@@ -8296,7 +8296,7 @@
       "04025"
     ],
     "capoluogo": false,
-    "popolazione": 4095,
+    "popolazione": 4037,
     "superficie": 45.1163,
     "coordinate": {
       "lat": 41.4092228,
@@ -8327,7 +8327,7 @@
       "04010"
     ],
     "capoluogo": false,
-    "popolazione": 2956,
+    "popolazione": 2948,
     "superficie": 42.094,
     "coordinate": {
       "lat": 41.5227399,
@@ -8358,7 +8358,7 @@
       "04026"
     ],
     "capoluogo": false,
-    "popolazione": 20400,
+    "popolazione": 20405,
     "superficie": 42.3842,
     "coordinate": {
       "lat": 41.2620131,
@@ -8389,7 +8389,7 @@
       "04020"
     ],
     "capoluogo": false,
-    "popolazione": 6028,
+    "popolazione": 6019,
     "superficie": 65.4349,
     "coordinate": {
       "lat": 41.3525576,
@@ -8420,7 +8420,7 @@
       "04010"
     ],
     "capoluogo": false,
-    "popolazione": 3723,
+    "popolazione": 3718,
     "superficie": 31.0005,
     "coordinate": {
       "lat": 41.5857769,
@@ -8451,7 +8451,7 @@
       "04014"
     ],
     "capoluogo": false,
-    "popolazione": 15084,
+    "popolazione": 15055,
     "superficie": 111.9206,
     "coordinate": {
       "lat": 41.4077161,
@@ -8482,7 +8482,7 @@
       "04027"
     ],
     "capoluogo": false,
-    "popolazione": 3295,
+    "popolazione": 3280,
     "superficie": 10.456,
     "coordinate": {
       "lat": 40.8945196,
@@ -8513,7 +8513,7 @@
       "04015"
     ],
     "capoluogo": false,
-    "popolazione": 13694,
+    "popolazione": 13674,
     "superficie": 57.0308,
     "coordinate": {
       "lat": 41.4735007,
@@ -8544,7 +8544,7 @@
       "04010"
     ],
     "capoluogo": false,
-    "popolazione": 1112,
+    "popolazione": 1119,
     "superficie": 35.3375,
     "coordinate": {
       "lat": 41.516334,
@@ -8575,7 +8575,7 @@
       "04010"
     ],
     "capoluogo": false,
-    "popolazione": 4087,
+    "popolazione": 4090,
     "superficie": 24.5796,
     "coordinate": {
       "lat": 41.5259527,
@@ -8606,7 +8606,7 @@
       "04010"
     ],
     "capoluogo": false,
-    "popolazione": 1127,
+    "popolazione": 1125,
     "superficie": 18.3615,
     "coordinate": {
       "lat": 41.6783492,
@@ -8637,7 +8637,7 @@
       "04010"
     ],
     "capoluogo": false,
-    "popolazione": 1060,
+    "popolazione": 1051,
     "superficie": 23.4654,
     "coordinate": {
       "lat": 41.4798825,
@@ -8668,7 +8668,7 @@
       "04016"
     ],
     "capoluogo": false,
-    "popolazione": 19326,
+    "popolazione": 19388,
     "superficie": 145.7807,
     "coordinate": {
       "lat": 41.2996133,
@@ -8699,7 +8699,7 @@
       "04017"
     ],
     "capoluogo": false,
-    "popolazione": 10089,
+    "popolazione": 10085,
     "superficie": 32.735,
     "coordinate": {
       "lat": 41.23294,
@@ -8730,7 +8730,7 @@
       "04020"
     ],
     "capoluogo": false,
-    "popolazione": 6878,
+    "popolazione": 6892,
     "superficie": 31.7156,
     "coordinate": {
       "lat": 41.2996127,
@@ -8761,7 +8761,7 @@
       "04013"
     ],
     "capoluogo": false,
-    "popolazione": 9951,
+    "popolazione": 9939,
     "superficie": 45.0222,
     "coordinate": {
       "lat": 41.5493637,
@@ -8792,7 +8792,7 @@
       "04018"
     ],
     "capoluogo": false,
-    "popolazione": 23766,
+    "popolazione": 23582,
     "superficie": 100.5267,
     "coordinate": {
       "lat": 41.4984503,
@@ -8823,7 +8823,7 @@
       "04010"
     ],
     "capoluogo": false,
-    "popolazione": 7465,
+    "popolazione": 7462,
     "superficie": 64.1145,
     "coordinate": {
       "lat": 41.4142408,
@@ -8854,7 +8854,7 @@
       "04029"
     ],
     "capoluogo": false,
-    "popolazione": 2990,
+    "popolazione": 2992,
     "superficie": 18.4457,
     "coordinate": {
       "lat": 41.2572489,
@@ -8885,7 +8885,7 @@
       "04020"
     ],
     "capoluogo": false,
-    "popolazione": 2845,
+    "popolazione": 2857,
     "superficie": 38.7719,
     "coordinate": {
       "lat": 41.3055109,
@@ -8916,7 +8916,7 @@
       "04019"
     ],
     "capoluogo": false,
-    "popolazione": 45055,
+    "popolazione": 45088,
     "superficie": 136.7235,
     "coordinate": {
       "lat": 41.2913038,
@@ -9009,7 +9009,7 @@
       "03010"
     ],
     "capoluogo": false,
-    "popolazione": 1779,
+    "popolazione": 1778,
     "superficie": 13.283,
     "coordinate": {
       "lat": 41.7928482,
@@ -9040,7 +9040,7 @@
       "03011"
     ],
     "capoluogo": false,
-    "popolazione": 27436,
+    "popolazione": 27426,
     "superficie": 96.4722,
     "coordinate": {
       "lat": 41.7263991,
@@ -9071,7 +9071,7 @@
       "03041"
     ],
     "capoluogo": false,
-    "popolazione": 2434,
+    "popolazione": 2431,
     "superficie": 51.5893,
     "coordinate": {
       "lat": 41.6881211,
@@ -9102,7 +9102,7 @@
       "03021"
     ],
     "capoluogo": false,
-    "popolazione": 4029,
+    "popolazione": 4027,
     "superficie": 77.8601,
     "coordinate": {
       "lat": 41.467676,
@@ -9133,7 +9133,7 @@
       "03012"
     ],
     "capoluogo": false,
-    "popolazione": 20630,
+    "popolazione": 20619,
     "superficie": 113.1698,
     "coordinate": {
       "lat": 41.7421952,
@@ -9164,7 +9164,7 @@
       "03031"
     ],
     "capoluogo": false,
-    "popolazione": 4898,
+    "popolazione": 4857,
     "superficie": 19.4705,
     "coordinate": {
       "lat": 41.4927211,
@@ -9195,7 +9195,7 @@
       "03032"
     ],
     "capoluogo": false,
-    "popolazione": 5376,
+    "popolazione": 5335,
     "superficie": 39.4047,
     "coordinate": {
       "lat": 41.5879643,
@@ -9226,7 +9226,7 @@
       "03020"
     ],
     "capoluogo": false,
-    "popolazione": 2136,
+    "popolazione": 2137,
     "superficie": 12.3664,
     "coordinate": {
       "lat": 41.5836525,
@@ -9288,7 +9288,7 @@
       "03042"
     ],
     "capoluogo": false,
-    "popolazione": 4079,
+    "popolazione": 4091,
     "superficie": 30.1417,
     "coordinate": {
       "lat": 41.6197927,
@@ -9319,7 +9319,7 @@
       "03040"
     ],
     "capoluogo": false,
-    "popolazione": 2405,
+    "popolazione": 2414,
     "superficie": 19.5258,
     "coordinate": {
       "lat": 41.3543477,
@@ -9350,7 +9350,7 @@
       "03040"
     ],
     "capoluogo": false,
-    "popolazione": 657,
+    "popolazione": 658,
     "superficie": 14.0664,
     "coordinate": {
       "lat": 41.5784982,
@@ -9381,7 +9381,7 @@
       "03022"
     ],
     "capoluogo": false,
-    "popolazione": 8214,
+    "popolazione": 8232,
     "superficie": 28.3513,
     "coordinate": {
       "lat": 41.6429592,
@@ -9412,7 +9412,7 @@
       "03030"
     ],
     "capoluogo": false,
-    "popolazione": 2609,
+    "popolazione": 2607,
     "superficie": 11.9866,
     "coordinate": {
       "lat": 41.7028359,
@@ -9443,7 +9443,7 @@
       "03030"
     ],
     "capoluogo": false,
-    "popolazione": 1596,
+    "popolazione": 1588,
     "superficie": 32.5278,
     "coordinate": {
       "lat": 41.7379257,
@@ -9474,7 +9474,7 @@
       "03030"
     ],
     "capoluogo": false,
-    "popolazione": 515,
+    "popolazione": 516,
     "superficie": 28.3945,
     "coordinate": {
       "lat": 41.6211446,
@@ -9505,7 +9505,7 @@
       "03034"
     ],
     "capoluogo": false,
-    "popolazione": 2385,
+    "popolazione": 2390,
     "superficie": 27.2341,
     "coordinate": {
       "lat": 41.6313026,
@@ -9536,7 +9536,7 @@
       "03043"
     ],
     "capoluogo": false,
-    "popolazione": 34760,
+    "popolazione": 34664,
     "superficie": 83.7257,
     "coordinate": {
       "lat": 41.4927017,
@@ -9567,7 +9567,7 @@
       "03030"
     ],
     "capoluogo": false,
-    "popolazione": 3089,
+    "popolazione": 3093,
     "superficie": 15.266,
     "coordinate": {
       "lat": 41.6790578,
@@ -9598,7 +9598,7 @@
       "03040"
     ],
     "capoluogo": false,
-    "popolazione": 827,
+    "popolazione": 822,
     "superficie": 10.0838,
     "coordinate": {
       "lat": 41.3780925,
@@ -9629,7 +9629,7 @@
       "03030"
     ],
     "capoluogo": false,
-    "popolazione": 3727,
+    "popolazione": 3730,
     "superficie": 27.893,
     "coordinate": {
       "lat": 41.5311137,
@@ -9691,7 +9691,7 @@
       "03023"
     ],
     "capoluogo": false,
-    "popolazione": 21962,
+    "popolazione": 21972,
     "superficie": 61.2022,
     "coordinate": {
       "lat": 41.5683975,
@@ -9722,7 +9722,7 @@
       "03024"
     ],
     "capoluogo": false,
-    "popolazione": 7940,
+    "popolazione": 7952,
     "superficie": 38.3318,
     "coordinate": {
       "lat": 41.54644,
@@ -9753,7 +9753,7 @@
       "03044"
     ],
     "capoluogo": false,
-    "popolazione": 7708,
+    "popolazione": 7691,
     "superficie": 39.1905,
     "coordinate": {
       "lat": 41.4813536,
@@ -9784,7 +9784,7 @@
       "03030"
     ],
     "capoluogo": false,
-    "popolazione": 1747,
+    "popolazione": 1745,
     "superficie": 14.5873,
     "coordinate": {
       "lat": 41.5560569,
@@ -9846,7 +9846,7 @@
       "03030"
     ],
     "capoluogo": false,
-    "popolazione": 603,
+    "popolazione": 604,
     "superficie": 45.0066,
     "coordinate": {
       "lat": 41.5500795,
@@ -9877,7 +9877,7 @@
       "03040"
     ],
     "capoluogo": false,
-    "popolazione": 1464,
+    "popolazione": 1469,
     "superficie": 26.3806,
     "coordinate": {
       "lat": 41.3458935,
@@ -9908,7 +9908,7 @@
       "03045"
     ],
     "capoluogo": false,
-    "popolazione": 3545,
+    "popolazione": 3532,
     "superficie": 108.1473,
     "coordinate": {
       "lat": 41.3836013,
@@ -9939,7 +9939,7 @@
       "03020"
     ],
     "capoluogo": false,
-    "popolazione": 503,
+    "popolazione": 502,
     "superficie": 12.8001,
     "coordinate": {
       "lat": 41.5035982,
@@ -9970,7 +9970,7 @@
       "03013"
     ],
     "capoluogo": false,
-    "popolazione": 19902,
+    "popolazione": 19906,
     "superficie": 81.0664,
     "coordinate": {
       "lat": 41.6925618,
@@ -10032,7 +10032,7 @@
       "03014"
     ],
     "capoluogo": false,
-    "popolazione": 10180,
+    "popolazione": 10135,
     "superficie": 32.9878,
     "coordinate": {
       "lat": 41.803881,
@@ -10063,7 +10063,7 @@
       "03035"
     ],
     "capoluogo": false,
-    "popolazione": 2589,
+    "popolazione": 2594,
     "superficie": 16.2949,
     "coordinate": {
       "lat": 41.6094983,
@@ -10094,7 +10094,7 @@
       "03030"
     ],
     "capoluogo": false,
-    "popolazione": 1191,
+    "popolazione": 1193,
     "superficie": 15.9807,
     "coordinate": {
       "lat": 41.6698513,
@@ -10125,7 +10125,7 @@
       "03100"
     ],
     "capoluogo": true,
-    "popolazione": 42836,
+    "popolazione": 42741,
     "superficie": 46.6027,
     "coordinate": {
       "lat": 41.6392366,
@@ -10156,7 +10156,7 @@
       "03010"
     ],
     "capoluogo": false,
-    "popolazione": 1929,
+    "popolazione": 1934,
     "superficie": 15.0003,
     "coordinate": {
       "lat": 41.7276137,
@@ -10187,7 +10187,7 @@
       "03040"
     ],
     "capoluogo": false,
-    "popolazione": 1164,
+    "popolazione": 1166,
     "superficie": 17.558,
     "coordinate": {
       "lat": 41.6569273,
@@ -10218,7 +10218,7 @@
       "03020"
     ],
     "capoluogo": false,
-    "popolazione": 2310,
+    "popolazione": 2309,
     "superficie": 33.1688,
     "coordinate": {
       "lat": 41.540133,
@@ -10280,7 +10280,7 @@
       "03036"
     ],
     "capoluogo": false,
-    "popolazione": 10517,
+    "popolazione": 10505,
     "superficie": 16.118,
     "coordinate": {
       "lat": 41.6784748,
@@ -10311,7 +10311,7 @@
       "03025"
     ],
     "capoluogo": false,
-    "popolazione": 11794,
+    "popolazione": 11791,
     "superficie": 48.6547,
     "coordinate": {
       "lat": 41.6389981,
@@ -10342,7 +10342,7 @@
       "03017"
     ],
     "capoluogo": false,
-    "popolazione": 3114,
+    "popolazione": 3113,
     "superficie": 26.496,
     "coordinate": {
       "lat": 41.6380586,
@@ -10373,7 +10373,7 @@
       "03018"
     ],
     "capoluogo": false,
-    "popolazione": 7852,
+    "popolazione": 7856,
     "superficie": 71.263,
     "coordinate": {
       "lat": 41.8047945,
@@ -10404,7 +10404,7 @@
       "03020"
     ],
     "capoluogo": false,
-    "popolazione": 1248,
+    "popolazione": 1251,
     "superficie": 42.3298,
     "coordinate": {
       "lat": 41.4670777,
@@ -10435,7 +10435,7 @@
       "03010"
     ],
     "capoluogo": false,
-    "popolazione": 3049,
+    "popolazione": 3038,
     "superficie": 27.4638,
     "coordinate": {
       "lat": 41.5918344,
@@ -10466,7 +10466,7 @@
       "03030"
     ],
     "capoluogo": false,
-    "popolazione": 1372,
+    "popolazione": 1371,
     "superficie": 44.6809,
     "coordinate": {
       "lat": 41.7491372,
@@ -10497,7 +10497,7 @@
       "03040"
     ],
     "capoluogo": false,
-    "popolazione": 1106,
+    "popolazione": 1107,
     "superficie": 62.2894,
     "coordinate": {
       "lat": 41.6466005,
@@ -10528,7 +10528,7 @@
       "03020"
     ],
     "capoluogo": false,
-    "popolazione": 2554,
+    "popolazione": 2562,
     "superficie": 32.886,
     "coordinate": {
       "lat": 41.4515021,
@@ -10559,7 +10559,7 @@
       "03030"
     ],
     "capoluogo": false,
-    "popolazione": 6326,
+    "popolazione": 6322,
     "superficie": 17.0393,
     "coordinate": {
       "lat": 41.4972719,
@@ -10590,7 +10590,7 @@
       "03010"
     ],
     "capoluogo": false,
-    "popolazione": 4248,
+    "popolazione": 4250,
     "superficie": 35.2293,
     "coordinate": {
       "lat": 41.8298189,
@@ -10621,7 +10621,7 @@
       "03040"
     ],
     "capoluogo": false,
-    "popolazione": 2374,
+    "popolazione": 2380,
     "superficie": 24.4169,
     "coordinate": {
       "lat": 41.4391423,
@@ -10652,7 +10652,7 @@
       "03026"
     ],
     "capoluogo": false,
-    "popolazione": 3847,
+    "popolazione": 3841,
     "superficie": 30.6091,
     "coordinate": {
       "lat": 41.5655085,
@@ -10683,7 +10683,7 @@
       "03037"
     ],
     "capoluogo": false,
-    "popolazione": 12067,
+    "popolazione": 12055,
     "superficie": 88.9326,
     "coordinate": {
       "lat": 41.4569915,
@@ -10745,7 +10745,7 @@
       "03027"
     ],
     "capoluogo": false,
-    "popolazione": 4991,
+    "popolazione": 4963,
     "superficie": 32.0796,
     "coordinate": {
       "lat": 41.6126339,
@@ -10776,7 +10776,7 @@
       "03030"
     ],
     "capoluogo": false,
-    "popolazione": 835,
+    "popolazione": 831,
     "superficie": 11.499,
     "coordinate": {
       "lat": 41.5874841,
@@ -10807,7 +10807,7 @@
       "03038"
     ],
     "capoluogo": false,
-    "popolazione": 6671,
+    "popolazione": 6678,
     "superficie": 43.148,
     "coordinate": {
       "lat": 41.551188,
@@ -10838,7 +10838,7 @@
       "03040"
     ],
     "capoluogo": false,
-    "popolazione": 289,
+    "popolazione": 291,
     "superficie": 31.1161,
     "coordinate": {
       "lat": 41.6134861,
@@ -10869,7 +10869,7 @@
       "03046"
     ],
     "capoluogo": false,
-    "popolazione": 1852,
+    "popolazione": 1859,
     "superficie": 37.4455,
     "coordinate": {
       "lat": 41.7082281,
@@ -10900,7 +10900,7 @@
       "03047"
     ],
     "capoluogo": false,
-    "popolazione": 2927,
+    "popolazione": 2920,
     "superficie": 15.8264,
     "coordinate": {
       "lat": 41.4067572,
@@ -10931,7 +10931,7 @@
       "03028"
     ],
     "capoluogo": false,
-    "popolazione": 2966,
+    "popolazione": 2978,
     "superficie": 24.3889,
     "coordinate": {
       "lat": 41.5026991,
@@ -10962,7 +10962,7 @@
       "03040"
     ],
     "capoluogo": false,
-    "popolazione": 865,
+    "popolazione": 864,
     "superficie": 8.8785,
     "coordinate": {
       "lat": 41.3904677,
@@ -10993,7 +10993,7 @@
       "03040"
     ],
     "capoluogo": false,
-    "popolazione": 1263,
+    "popolazione": 1266,
     "superficie": 17.1458,
     "coordinate": {
       "lat": 41.3658634,
@@ -11024,7 +11024,7 @@
       "03048"
     ],
     "capoluogo": false,
-    "popolazione": 1765,
+    "popolazione": 1767,
     "superficie": 17.7023,
     "coordinate": {
       "lat": 41.4018505,
@@ -11055,7 +11055,7 @@
       "03049"
     ],
     "capoluogo": false,
-    "popolazione": 5549,
+    "popolazione": 5571,
     "superficie": 41.1112,
     "coordinate": {
       "lat": 41.5398497,
@@ -11086,7 +11086,7 @@
       "03030"
     ],
     "capoluogo": false,
-    "popolazione": 1175,
+    "popolazione": 1178,
     "superficie": 21.7518,
     "coordinate": {
       "lat": 41.6023196,
@@ -11117,7 +11117,7 @@
       "03040"
     ],
     "capoluogo": false,
-    "popolazione": 2339,
+    "popolazione": 2345,
     "superficie": 27.5841,
     "coordinate": {
       "lat": 41.4594133,
@@ -11148,7 +11148,7 @@
       "03010"
     ],
     "capoluogo": false,
-    "popolazione": 2935,
+    "popolazione": 2929,
     "superficie": 15.4659,
     "coordinate": {
       "lat": 41.8405932,
@@ -11179,7 +11179,7 @@
       "03040"
     ],
     "capoluogo": false,
-    "popolazione": 700,
+    "popolazione": 703,
     "superficie": 50.8718,
     "coordinate": {
       "lat": 41.6703927,
@@ -11210,7 +11210,7 @@
       "03010"
     ],
     "capoluogo": false,
-    "popolazione": 2380,
+    "popolazione": 2392,
     "superficie": 19.3422,
     "coordinate": {
       "lat": 41.6706386,
@@ -11241,7 +11241,7 @@
       "03039"
     ],
     "capoluogo": false,
-    "popolazione": 24672,
+    "popolazione": 24656,
     "superficie": 72.2853,
     "coordinate": {
       "lat": 41.720079,
@@ -11272,7 +11272,7 @@
       "03020"
     ],
     "capoluogo": false,
-    "popolazione": 2253,
+    "popolazione": 2230,
     "superficie": 10.2671,
     "coordinate": {
       "lat": 41.6010672,
@@ -11303,7 +11303,7 @@
       "03019"
     ],
     "capoluogo": false,
-    "popolazione": 4557,
+    "popolazione": 4571,
     "superficie": 35.6932,
     "coordinate": {
       "lat": 41.6090926,
@@ -11365,7 +11365,7 @@
       "03010"
     ],
     "capoluogo": false,
-    "popolazione": 1317,
+    "popolazione": 1318,
     "superficie": 12.0103,
     "coordinate": {
       "lat": 41.7884877,
@@ -11396,7 +11396,7 @@
       "03020"
     ],
     "capoluogo": false,
-    "popolazione": 4648,
+    "popolazione": 4646,
     "superficie": 18.0279,
     "coordinate": {
       "lat": 41.6296836,
@@ -11427,7 +11427,7 @@
       "03010"
     ],
     "capoluogo": false,
-    "popolazione": 1699,
+    "popolazione": 1660,
     "superficie": 54.159,
     "coordinate": {
       "lat": 41.8623768,
@@ -11458,7 +11458,7 @@
       "03010"
     ],
     "capoluogo": false,
-    "popolazione": 1594,
+    "popolazione": 1592,
     "superficie": 12.7421,
     "coordinate": {
       "lat": 41.7757559,
@@ -11489,7 +11489,7 @@
       "03020"
     ],
     "capoluogo": false,
-    "popolazione": 2323,
+    "popolazione": 2311,
     "superficie": 39.5808,
     "coordinate": {
       "lat": 41.4444647,
@@ -11551,7 +11551,7 @@
       "03040"
     ],
     "capoluogo": false,
-    "popolazione": 1365,
+    "popolazione": 1374,
     "superficie": 59.0523,
     "coordinate": {
       "lat": 41.5520883,
@@ -11582,7 +11582,7 @@
       "03029"
     ],
     "capoluogo": false,
-    "popolazione": 19402,
+    "popolazione": 19428,
     "superficie": 119.3919,
     "coordinate": {
       "lat": 41.6907583,
@@ -11613,7 +11613,7 @@
       "03030"
     ],
     "capoluogo": false,
-    "popolazione": 694,
+    "popolazione": 696,
     "superficie": 8.3968,
     "coordinate": {
       "lat": 41.6763458,
@@ -11644,7 +11644,7 @@
       "03010"
     ],
     "capoluogo": false,
-    "popolazione": 2050,
+    "popolazione": 2066,
     "superficie": 45.8739,
     "coordinate": {
       "lat": 41.7767699,
@@ -11675,7 +11675,7 @@
       "03040"
     ],
     "capoluogo": false,
-    "popolazione": 1129,
+    "popolazione": 1131,
     "superficie": 17.0541,
     "coordinate": {
       "lat": 41.6136076,
@@ -11706,7 +11706,7 @@
       "03030"
     ],
     "capoluogo": false,
-    "popolazione": 2436,
+    "popolazione": 2434,
     "superficie": 17.6862,
     "coordinate": {
       "lat": 41.5125474,
@@ -11737,7 +11737,7 @@
       "03020"
     ],
     "capoluogo": false,
-    "popolazione": 1564,
+    "popolazione": 1570,
     "superficie": 20.1532,
     "coordinate": {
       "lat": 41.5169756,
@@ -11768,7 +11768,7 @@
       "03040"
     ],
     "capoluogo": false,
-    "popolazione": 282,
+    "popolazione": 281,
     "superficie": 20.7524,
     "coordinate": {
       "lat": 41.5251398,
